@@ -1,6 +1,6 @@
 cask "easy-write" do
-  version "2.1.0"
-  sha256 "ad76d7f16d223966ac3132b0f026c44ac6dc2848b84038f624f1e492afa86209"
+  version "2.2.0"
+  sha256 "8eada9a9f9c285e77cddffbce169b26c5af4ec4d66e35c6b8829dabf1d0ad0bf"
 
   url "https://github.com/onekapisch/easy-write/releases/download/v#{version}/EasyWrite-#{version}.dmg"
   name "Easy Write"
